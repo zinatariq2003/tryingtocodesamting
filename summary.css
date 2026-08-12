@@ -1,0 +1,211 @@
+.first{
+display: inline-block;
+
+
+
+}
+.second{
+    display:block;
+    height: 450px;
+    width: 320px;
+background-color: rgb(75, 37, 247);
+    text-align: center;
+    border-radius: 40px;
+    color: white;
+    font-family:Hanken Grotesk;
+    font-weight: 500;
+    display: flex;
+  flex-direction: column;   /* ترتيب الرقم والعبارة فوق بعضهما */
+  justify-content: center;  /* 👈 التوسيط العمودي (ينزل الرقم للمنتصف) */
+  align-items: center;
+  
+}
+.circle{
+
+height: 200px;
+width: 200px;
+border-radius: 50%;
+background: linear-gradient(to bottom, hsl(256, 72%, 46%), hsl(241, 72%, 46%, 0));
+ margin: 30px auto;
+ display: flex;
+  flex-direction: column;   /* ترتيب الرقم والعبارة فوق بعضهما */
+  justify-content: center;  /* 👈 التوسيط العمودي (ينزل الرقم للمنتصف) */
+  align-items: center;
+}
+.number{
+    font-size: 60px;
+    font-weight: 800;
+    display: block;
+    line-height: 1;
+    color: white;
+
+}
+
+.total{
+    color: hsl(241, 100%, 89%); /* لون بنفسجي فاتح شفاف قليلاً */
+}
+.great{
+    font-size: 20px;
+    font-weight: 700;
+    margin:  20 auto;
+}
+
+p{
+     color: hsl(241, 100%, 89%);
+     line-height: 1.2;
+     margin: 0 auto;
+}
+.result{
+    display:inline-block;
+    width:320px ;
+    height:450px ;
+    background-color: azure;
+    border-radius: 40px;
+       display: flex;
+  flex-direction: column;   /* ترتيب الرقم والعبارة فوق بعضهما */
+ 
+}
+.main-container{
+    background-color: rgb(211, 220, 248);
+    width: 1585px;
+height: 900px;
+  display: flex;
+  justify-content: center;  /* 👈 التوسيط العمودي (ينزل الرقم للمنتصف) */
+  align-items: center;
+  margin:  0 auto;
+}
+
+body{
+
+    background-color: rgb(211, 220, 248);
+    margin: 0;
+    padding: 0;
+}
+
+.itemdisplay{
+  
+    height: 450px;
+    width: 320px;
+background-color: rgb(236, 236, 237);
+    text-align:left ;
+    border-radius: 40px;
+    color: rgb(10, 2, 8);
+    font-family:Hanken Grotesk;
+    font-weight: 500;
+    display: flex;
+  flex-direction:column;   /* ترتيب الرقم والعبارة فوق بعضهما */
+  justify-content:flex-start;  /* 👈 التوسيط العمودي (ينزل الرقم للمنتصف) */
+  align-items: flex-start;
+ 
+    
+}
+.sammaryword{
+
+    margin-top: 42px;
+    margin-left: 30px;
+    font-size: 18px;
+    font-weight: 700;
+}
+.rect{
+display: flex;
+height: 30px;
+width: 250px;
+background-color: rgb(248, 228, 232);
+padding-top: 10px;
+padding-bottom: 3px;
+    margin-left: 30px;
+    border-radius: 10px;
+        margin-top: 30px;
+  align-items: center; /* لمحاذاة العناصر عمودياً في المنتصف */
+  gap: 8px;
+  margin-bottom: 10px;
+
+
+
+}
+.rectword{
+    color: rgb(255, 33, 33);
+    display: inline;
+    padding-bottom: 0;
+    margin-left: 10px;
+}
+
+.number1{
+    display: inline;
+    margin-left: 80px;
+    color: rgb(99, 96, 96);
+
+}
+.eith{
+    color:rgb(16, 3, 3) ;
+}
+.memory{
+    display: flex;
+height: 30px;
+width: 250px;
+background-color: rgb(241, 221, 199,0.5);
+padding-top: 10px;
+padding-bottom: 3px;
+    margin-left: 30px;
+    border-radius: 10px;
+        margin-top: 10px;
+        margin-bottom: 10px;
+  align-items: center; /* لمحاذاة العناصر عمودياً في المنتصف */
+  gap: 8px;
+ 
+}
+.memoryword{
+    color: rgb(236, 152, 69,0.5);
+}
+.Verbal{
+     display: flex;
+height: 30px;
+width: 250px;
+background-color: rgb(204, 227, 253,0.5);
+padding-top: 10px;
+padding-bottom: 3px;
+    margin-left: 30px;
+    border-radius: 10px;
+        margin-top: 10px;
+        margin-bottom: 10px;
+  align-items: center; /* لمحاذاة العناصر عمودياً في المنتصف */
+  gap: 8px;
+ 
+}
+.verblword{
+    color: rgb(53, 188, 53);
+}
+
+.Visual{
+        display: flex;
+height: 30px;
+width: 250px;
+background-color: rgba(201, 192, 255, 0.5);
+padding-top: 10px;
+padding-bottom: 3px;
+    margin-left: 30px;
+    border-radius: 10px;
+        margin-top: 10px;
+        margin-bottom: 10px;
+  align-items: center; /* لمحاذاة العناصر عمودياً في المنتصف */
+  gap: 8px; 
+}
+.Visualword{
+
+    color: rgb(85, 27, 247);
+}
+.continue{
+    height: 40px;
+width: 240px;
+background-color: rgb(43, 41, 57);
+color: white;
+font-size: 18px;
+font-family:Hanken Grotesk ;
+padding-top: 10px;
+padding-bottom: 15px;
+    margin-left: 30px;
+    border-radius: 30px;
+        margin-top: 20px;
+        margin-bottom: 10px;
+        border: none;
+}
